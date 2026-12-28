@@ -46,12 +46,14 @@ class HarshakshSingh:
 
 ### 🔬 Open work
 
-- 🛡️ **[RubberStamp](https://github.com/harshaksh-singh/rubberstamp)**: can a cheap audit predict which RL grader blind spots a model will learn to exploit? A helpdesk world with planted grader flaws and a GRPO harness. ([project site](https://harshaksh-singh.github.io/rubberstamp/))
-- 🗣️ **[TongueTied](https://github.com/harshaksh-singh/tonguetied)**: a Hinglish tool-calling benchmark and RL setup with an audited reward.
-- 🌐 **[Portfolio](https://github.com/harshaksh-singh/Portfolio)**: Next.js and React portfolio with a working contact form. ([live](https://harshaksh-singh.vercel.app))
-- 🔐 **[Admin Dashboard](https://github.com/harshaksh-singh/Admin-Dashboard---Role-Based-Access-Control)**: role-based access control in React and Redux.
-- 📚 **[Git & GitHub Mastery](https://github.com/harshaksh-singh/git-github-mastery)**: a deep Git course with hands-on labs.
-- 🏃 **[Human Activity Recognition](https://github.com/harshaksh-singh/Human-Activity-Recognition)**: 96% accuracy from smartphone sensor data.
+| Project | Area | What it does | Links |
+|---|---|---|---|
+| 🛡️ **RubberStamp** | RL · AI safety | Audits an RL grader for blind spots a model could learn to exploit, with planted flaws and a GRPO harness | [Code](https://github.com/harshaksh-singh/rubberstamp) · [Site](https://harshaksh-singh.github.io/rubberstamp/) |
+| 🗣️ **TongueTied** | LLM tool calling | Hinglish tool-calling benchmark and RL setup with an audited reward | [Code](https://github.com/harshaksh-singh/tonguetied) |
+| 🌐 **Portfolio** | Full stack | Next.js and React portfolio with a working contact form (email + MongoDB) | [Code](https://github.com/harshaksh-singh/Portfolio) · [Live](https://harshaksh-singh.vercel.app) |
+| 🔐 **Admin Dashboard** | Frontend | Role-based access control with user and role management in React and Redux | [Code](https://github.com/harshaksh-singh/Admin-Dashboard---Role-Based-Access-Control) |
+| 📚 **Git & GitHub Mastery** | Developer education | A deep Git and GitHub course with hands-on labs | [Code](https://github.com/harshaksh-singh/git-github-mastery) |
+| 🏃 **Human Activity Recognition** | Machine learning | Classifies activities from smartphone sensor data with 96% accuracy | [Code](https://github.com/harshaksh-singh/Human-Activity-Recognition) |
 
 <sub>Most of my professional work is private under NDA.</sub>
 
