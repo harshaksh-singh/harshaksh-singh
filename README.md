@@ -19,6 +19,15 @@ class HarshakshSingh:
     location   = "Gurugram, India"
 ```
 
+### 🟢 Open to work
+
+| | |
+|---|---|
+| **Roles** | AI Engineer · Forward Deployed Engineer (FDE) · AI/ML Engineer · AI Research Engineer · Software Engineer (Python) |
+| **Work mode** | On-site · Hybrid · Remote |
+| **Location** | Gurugram, India · open to relocation |
+| **Reach me** | [singhharshaksh@gmail.com](mailto:singhharshaksh@gmail.com) · [LinkedIn](https://linkedin.com/in/harshakshsingh) |
+
 ### 🏆 Highlights
 
 ```diff
