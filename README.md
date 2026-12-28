@@ -1,6 +1,6 @@
 ## Hi, I'm Harshaksh Singh 👋
 
-**AI Engineer · FDE · Software Engineer (Python, AI/ML)**: Agentic AI · LLM Evaluation · RL Environments · **Immediate Joiner**
+**AI Engineer · FDE · Software Engineer (Python, AI/ML)**: Agentic AI · LLM Evaluation · RL Environments
 
 I build the systems that AI labs use to train and evaluate their models: agent harnesses that run coding agents in parallel, sandboxed Docker environments; LLM-as-a-judge graders; reinforcement learning environments on large real-world codebases; and agentic platforms that automate evaluation-task creation end to end.
 
@@ -28,4 +28,4 @@ I build the systems that AI labs use to train and evaluate their models: agent h
 **Infra:** Docker · Kubernetes · AWS · Linux · Git · CI/CD
 
 ---
-*Open to AI Engineer, Forward Deployed Engineer, AI/ML, AI Research and Software Engineer (Python) roles. Available to join immediately.*
+*Open to AI Engineer, Forward Deployed Engineer, AI/ML, AI Research and Software Engineer (Python) roles.*
